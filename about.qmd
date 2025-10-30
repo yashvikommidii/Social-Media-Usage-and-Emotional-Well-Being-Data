@@ -1,0 +1,13 @@
+---
+title: "About"
+format: html
+editor: visual
+---
+
+This project was developed by *\[Data Lens\]* For [INFO 526 - Data Analysis and Visualization](https://datavizaz.org/) at the University of Arizona, taught by Dr. Anna Leach. The team is comprised of the following team members.
+
+-   Muhammad Jawad: 2nd year PhD Student (Hydrology Major/ ML Minor). Motivated to work on integratig process based geophysical models with ML models.
+
+-   Cherukuru Bharath: 2nd Semester Master of Science Data Science Student at College of Information Science.
+
+-   Yashvi Kommidi : 2nd Semester Master of Science Data Science Student at College of Information Science.

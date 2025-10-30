@@ -1,0 +1,12 @@
+name: proj2datalens
+title: proj2datalens
+username: yashvikommidi
+account: yashvikommidi
+server: shinyapps.io
+hostUrl: https://api.shinyapps.io/v1
+appId: 14679365
+bundleId: 10229777
+url: https://yashvikommidi.shinyapps.io/proj2datalens/
+version: 1
+asMultiple: FALSE
+asStatic: FALSE

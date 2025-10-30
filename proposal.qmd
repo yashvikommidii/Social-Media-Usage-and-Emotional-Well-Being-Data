@@ -1,0 +1,121 @@
+---
+title: "Social Media Signals: Predicting Emotional Well-Being from Online Behavior"
+subtitle: "Proposal"
+author: 
+  - name: "Data Lens"
+    affiliations:
+      - name: "College of Information Science, University of Arizona"
+format:
+  html:
+    code-tools: true
+    code-overflow: wrap
+    code-line-numbers: true
+    embed-resources: true
+editor: visual
+code-annotations: hover
+execute:
+  warning: false
+---
+
+## Goal of the Project:
+
+An interactive dashboard that explores the relationship between social media usage patterns and users emotional well-being through dynamic visualizations and data-driven insights.
+
+## Description:
+
+The rise of social media has significantly altered how individuals communicate and express themselves. While these platforms offer numerous benefits, such as connectivity and entertainment, there is growing concern about their impact on emotional health
+
+As a part of this project, we are exploring how social media habits might affect how people feel. With more time spent online, especially on different social media platforms like Instagram, Snapchat, LinkedIn, or Facebook, there is growing interest in how this digital behavior connects to emotions such as happiness, anxiety, boredom, or sadness.
+
+We will create an interactive dashboard to visualize these patterns. The dashboard will be built using Plotly Dash / Tableau / Power BI (tool to be finalized), enabling real-time filtering and exploration. This dashboard will helps us to understand the connection between these areas. It helps us to explore how factors like age, gender, time spent on social media, and user activity (like posts, likes, and messages) relate to a person’s emotional well-being. Interactive charts and 3D representations of the questions we are analyzing will help us to filter the data, compare platforms, and spot trends across different groups.
+
+## Dataset
+
+We are using the Social Media Usage and Emotional Well-Being dataset created by AI Inventor Emirhan Bulut, which is publicly available on Kaggle. The Social Media Usage and Emotional Well-Being dataset, created by AI Inventor Emirhan Bulut, explores the connection between how people use social media and how they feel emotionally. It combines user activity data across different platforms with emotional states, making it ideal for studying digital habits and mental well-being.
+
+The dataset, created by AI Inventor Emirhan Bulut, is based on a **hypothetical survey methodology** designed to simulate real-world social media usage and emotional well-being patterns. It includes synthetic data reflecting users’ daily activities, engagement metrics, and self-reported emotional states. The structured data was organized into training, validation, and test sets for modeling purposes.
+
+The core motivation behind selecting this dataset is to explore how different aspects of social media usage such as likes, comments, and screen time—relate to users emotional well-being. Given the increasing influence of social media on daily life, understanding these patterns is both timely and valuable. Our goal is not just to answer specific questions but to identify broader trends that may inform mental health awareness and digital behavior. 
+
+The dataset comprises following dimensions: 1,000 entries (rows) and 10 columns. Each row represents a unique user, and the columns capture various aspects of social media usage and emotional well-being.​ We have three files as a part of dataset, train, test and val files. Mostly we will be using train file to create visualisations.
+
+**Demographics:**
+
+***User_ID***: Unique identifier for the user.
+
+***Age***: Age in years
+
+***Gender***: Female, Male, or Non-binary
+
+**Platform Details:**
+
+***Platform***: The social media platform the user engages with (Instagram, Twitter, Facebook, Snapchat, etc.)
+
+**Usage Metrics (per day)**:
+
+***Daily_Usage_Time (minutes)***: Total time spent on the platform
+
+***Posts_Per_Day***: Number of posts made
+
+***Likes_Received_Per_Day***: Likes received
+
+***Comments_Received_Per_Day***: Comments received
+
+***Messages_Sent_Per_Day***: Private or direct messages sent
+
+**Emotional State**:
+
+***Dominant_Emotion***: The user’s most prominent emotion that day (e.g., Happiness, Sadness, Anxiety, Anger, Boredom, Neutral)
+
+Questions
+
+As part of this project, we aim to explore the following questions:
+
+**Is there a relationship between the different actions in social media and the dominant emotions of people?**
+
+We want to investigate whether users who receive more positive engagement (likes/comments) on their posts tend to report feeling happier.
+
+**How does daily screen time relate to emotional well-being?**
+
+This question explores whether spending more or less time on social media platforms is linked to emotional states such as happiness, sadness, anxiety, or boredom.
+
+## Analysis plan
+
+1.  **Is there a relationship between the different actions in social media and the dominant emotions of people?**
+
+-   **Variables involved:**
+
+    1.  ***Likes_Received_Per_Day***
+    2.  ***Comments_Received_Per_Day'***
+    3.  ***Dominant_Emotion***
+
+    **Targeted emotional outcome:**
+
+-   Focus on entries where ***Dominant_Emotion == Happiness***
+
+To explore the relationship between likes, comments, and reported happiness, we plan to create a **3D plot**. This visualization will help us see how user engagement (likes and comments) relates to happiness as an emotional outcome. By plotting these variables together, we aim to identify patterns or clusters linked to higher levels of happiness.
+
+2.  **How does daily screen time relate to emotional well-being?**
+
+-   **Variables involved:**
+
+    1.  ***Daily_Usage_Time***
+    2.  ***Dominant_Emotion***
+    3.  ***Platform***
+
+-   **Planned analysis steps:**
+
+Group users by emotion and compare average daily usage and consider the Platform feature.
+
+To analyze how daily screen time relates to emotional well-being, we will use a **radial bar chart** to visualize the **average daily usage time** for each dominant emotion. This circular layout will help us easily compare emotional states and highlight which emotions are associated with higher or lower screen time.
+
+Action Plan:
+
+| **Task** | **Status** | **Assignee** | **Due** | **Priority** | **Summary** |
+|------------|------------|------------|------------|------------|------------|
+| Dataset Exploration & Cleaning | In Progress | All Team Members | Week 1 | High | Explore the dataset, handle missing values, and ensure it's analysis-ready |
+| Q1 Visualization | Backlog | All Team Members | Week 2 | Moderate | Create 3D plot to explore how engagement relates to happiness |
+| Q2 Visualization | Backlog | All Team Members | Week 2 | Moderate | Analyze how daily screen time relates to emotional well-being |
+| Dashboard Development | Backlog | All Team Members | Week 2 | Moderate | Build dashboard layout, add filters, integrate plots |
+| Write-up | Backlog | All Team Members | Week 3 | Moderate | Document findings and insights for each research question |
+| Presentation | Backlog | All Team Members | Week 3 | Moderate | Prepare slides to present visualizations, results, and conclusions |
